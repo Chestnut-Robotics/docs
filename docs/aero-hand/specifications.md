@@ -43,7 +43,7 @@ Hardware revision R2.7.
 |---|---|
 | Control modes | Position · velocity · torque/current (MIT mode) · impedance |
 | Supported systems | Ubuntu · Windows · ROS 2 |
-| SDK / API | C++ and Python libraries · URDF · teleoperation support |
+| SDK / API | Python library (C++ coming soon) · URDF · teleoperation support |
 
 ## Environment and reliability
 

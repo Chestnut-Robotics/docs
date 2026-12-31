@@ -6,7 +6,7 @@ Software, firmware, models and CAD in one place.
 
 | Item | Version | Link |
 |---|---|---|
-| Aero Hand SDK (C++ / Python) | | *coming soon* |
+| Aero Hand SDK (Python, C++ to follow) | | *coming soon* |
 | ROS 2 packages | | *coming soon* |
 | Teleoperation app | | *coming soon* |
 
