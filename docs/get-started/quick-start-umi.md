@@ -7,7 +7,7 @@ Put on Aero UMI, calibrate and record your first episode.
 
 ## In the box
 
-*To be written:* Aero UMI, straps, battery, cables, optional head module and wrist camera.
+*To be written:* Aero UMI, straps, battery, cables, optional Aero Ego Headband, wrist tracker and wrist camera.
 
 ## 1. Charge and power on
 

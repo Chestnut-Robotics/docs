@@ -30,11 +30,12 @@ Each module is a conformal flexible piezoresistive array.
 
 | Specification | Value |
 |---|---|
-| Force resolution | 0.1 N |
-| Force axes | Normal (F<sub>n</sub>) and 2D shear (F<sub>t</sub>) |
-| Output | Per-point 3D force vectors and a resultant 3D force vector per module |
+| Fingertip force resolution | 0.1 N |
+| Force axes, fingertips | Normal (F<sub>n</sub>) and 2D shear (F<sub>t</sub>) |
+| Force axes, palm | Normal (F<sub>n</sub>) only |
+| Output, fingertips | Per-point 3D force vectors and a resultant 3D force vector per module |
+| Output, palm | Per-point normal force |
 | Sensing range | 0.1–20 N |
-| Refresh rate | 70–100 Hz |
 
 ## Electrical interface
 
@@ -57,4 +58,4 @@ Same connector and pinout as [Aero Hand](../aero-hand/tactile.md#electrical-inte
 
 ## Reading tactile data
 
-*To be written:* topic names, message schema and a Python example.
+Topic names, message schema and a Python example are coming soon.

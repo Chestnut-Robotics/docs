@@ -1,6 +1,6 @@
-# SDK (C++ and Python)
+# Python SDK
 
-Control Aero Hand and stream Aero UMI from your own code.
+Control Aero Hand and stream Aero UMI from your own code. C++ is coming soon.
 
 !!! note "Draft"
     This page is a placeholder. Content is being written.

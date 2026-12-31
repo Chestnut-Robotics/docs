@@ -30,18 +30,12 @@ Hardware revision R2.7.
 | Joint angle | 14-bit magnetic encoders, 0.05° accuracy |
 | Joint torque | Estimated from motor current |
 | Tactile | Six modules on the fingertips and palm |
-| Tactile resolution | 0.1 N |
+| Tactile force axes | Fingertips: normal and shear (three-axis) · palm: normal only |
+| Fingertip tactile resolution | 0.1 N |
 
 ## Electrical and communication
 
-| Specification | Value |
-|---|---|
-| Operating voltage | 20–50 VDC wide input |
-| Continuous stall current | 6 A at 24 VDC |
-| Standby power | < 7.2 W |
-| Communication | CAN FD |
-| Control frequency | 10 kHz low-level current loop · 200 Hz high-level communication |
-| Connectors | XT30-M power · A1257H-CJT CAN FD |
+20–50 VDC input, CAN FD communication. Current, power, connectors and control frequency are in [Electrical and communication](electrical.md).
 
 ## Software and control
 
@@ -49,7 +43,7 @@ Hardware revision R2.7.
 |---|---|
 | Control modes | Position · velocity · torque/current (MIT mode) · impedance |
 | Supported systems | Ubuntu · Windows · ROS 2 |
-| SDK / API | C++ and Python libraries · URDF · teleoperation support |
+| SDK / API | Python library (C++ coming soon) · URDF · teleoperation support |
 
 ## Environment and reliability
 
@@ -58,9 +52,7 @@ Hardware revision R2.7.
 | Operating temperature | −10 °C to +60 °C |
 | Storage temperature | −20 °C to +70 °C |
 | Operating humidity | 10% to 90% RH, non-condensing |
-| Protection | IP54 |
 | Shock | Passes 1 m drop test |
-| Lifetime (MTBF) | > 300,000 full grasp cycles |
 
 ## Mounting and package
 
