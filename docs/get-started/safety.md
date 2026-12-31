@@ -11,7 +11,7 @@ Read before first use.
 
 ## Operating conditions
 
-*To be written:* temperature, humidity, IP54 scope.
+*To be written:* temperature and humidity.
 
 ## Features not yet available
 

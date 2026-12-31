@@ -7,7 +7,7 @@ An 18-DoF dexterous robot hand, built to learn and deploy on the same hardware.
 - **18 DoF**, 15 active and 3 coupled
 - **10 N** fingertip pinch, **45 N** power grasp
 - **≤ 0.5 s** full open to full close
-- **≤ 800 g**, IP54
+- **≤ 800 g**
 
 ## In this section
 

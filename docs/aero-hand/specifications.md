@@ -52,7 +52,6 @@ Hardware revision R2.7.
 | Operating temperature | −10 °C to +60 °C |
 | Storage temperature | −20 °C to +70 °C |
 | Operating humidity | 10% to 90% RH, non-condensing |
-| Protection | IP54 |
 | Shock | Passes 1 m drop test |
 
 ## Mounting and package
