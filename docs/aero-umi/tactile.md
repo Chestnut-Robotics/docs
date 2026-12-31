@@ -34,7 +34,6 @@ Each module is a conformal flexible piezoresistive array.
 | Force axes | Normal (F<sub>n</sub>) and 2D shear (F<sub>t</sub>) |
 | Output | Per-point 3D force vectors and a resultant 3D force vector per module |
 | Sensing range | 0.1–20 N |
-| Refresh rate | 70–100 Hz |
 
 ## Electrical interface
 

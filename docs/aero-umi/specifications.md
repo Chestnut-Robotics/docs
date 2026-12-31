@@ -23,7 +23,7 @@ Current production revision.
 
 ## Tactile
 
-About 500 channels on six modules (five fingertips and the palm), 0.1 N resolution, normal and shear force. Channel layout, range, refresh rate and wiring are in [Tactile interface](tactile.md).
+About 500 channels on six modules (five fingertips and the palm), 0.1 N resolution, normal and shear force. Channel layout, range and wiring are in [Tactile interface](tactile.md).
 
 ## Data, sync and tracking
 
@@ -31,8 +31,8 @@ About 500 channels on six modules (five fingertips and the palm), 0.1 N resoluti
 |---|---|
 | Clock | Single hardware-triggered clock line, no OS scheduling jitter |
 | Cross-stream alignment | < 1 ms, verified on every episode |
-| Streams | Hand joint angles · tactile force · wrist 6-DoF pose · wrist RGB (optional) · head module streams when fitted |
-| Wrist 6-DoF tracking | Optical-inertial fusion, sub-millimeter trajectory accuracy |
+| Streams | Hand joint angles · tactile force · wrist 6-DoF pose (optional, wrist tracking) · wrist RGB (optional, wrist camera) · egocentric video and head pose (optional, head module) |
+| Wrist 6-DoF pose | Optional, with wrist tracking |
 | Connectivity | USB-C wired · Wi-Fi 6E wireless |
 | Output | Packets with hardware timestamps, over ROS 2, ZeroMQ or gRPC |
 
