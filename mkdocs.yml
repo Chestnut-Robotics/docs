@@ -96,7 +96,7 @@ nav:
       - aero-umi/index.md
       - Specifications: aero-umi/specifications.md
       - Tactile interface: aero-umi/tactile.md
-      - Head module: aero-umi/head-module.md
+      - Aero Ego Headband: aero-umi/head-module.md
   - Data:
       - data/index.md
       - Sample data: data/sample-data.md

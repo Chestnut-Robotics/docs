@@ -30,7 +30,8 @@ Hardware revision R2.7.
 | Joint angle | 14-bit magnetic encoders, 0.05° accuracy |
 | Joint torque | Estimated from motor current |
 | Tactile | Six modules on the fingertips and palm |
-| Tactile resolution | 0.1 N |
+| Tactile force axes | Fingertips: normal and shear (three-axis) · palm: normal only |
+| Fingertip tactile resolution | 0.1 N |
 
 ## Electrical and communication
 
@@ -53,7 +54,6 @@ Hardware revision R2.7.
 | Operating humidity | 10% to 90% RH, non-condensing |
 | Protection | IP54 |
 | Shock | Passes 1 m drop test |
-| Lifetime (MTBF) | > 300,000 full grasp cycles |
 
 ## Mounting and package
 

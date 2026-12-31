@@ -48,7 +48,9 @@ CAD for the tactile modules is listed in [Downloads](../downloads.md#models-and-
 |---|---|
 | Modules | Six: five fingertips and the palm |
 | Sensor type | High-resolution multi-dimensional flexible arrays |
-| Force resolution | 0.1 N |
+| Fingertip force resolution | 0.1 N |
+| Force axes, fingertips | Normal and shear (three-axis) |
+| Force axes, palm | Normal only |
 
 ## Reading tactile data
 

@@ -23,7 +23,7 @@ Current production revision.
 
 ## Tactile
 
-About 500 channels on six modules (five fingertips and the palm), 0.1 N resolution, normal and shear force. Channel layout, range and wiring are in [Tactile interface](tactile.md).
+About 500 channels on six modules (five fingertips and the palm). Fingertips measure normal and shear force at 0.1 N resolution; the palm measures normal force. Channel layout, range and wiring are in [Tactile interface](tactile.md).
 
 ## Data, sync and tracking
 
@@ -31,8 +31,7 @@ About 500 channels on six modules (five fingertips and the palm), 0.1 N resoluti
 |---|---|
 | Clock | Single hardware-triggered clock line, no OS scheduling jitter |
 | Cross-stream alignment | < 1 ms, verified on every episode |
-| Streams | Hand joint angles · tactile force · wrist 6-DoF pose (optional, wrist tracking) · wrist RGB (optional, wrist camera) · egocentric video and head pose (optional, head module) |
-| Wrist 6-DoF pose | Optional, with wrist tracking |
+| Streams | Hand joint angles · tactile force · wrist 6-DoF pose (optional, wrist tracker) · wrist RGB (optional, wrist camera) · egocentric video and head pose (optional, Aero Ego Headband) |
 | Connectivity | USB-C wired · Wi-Fi 6E wireless |
 | Output | Packets with hardware timestamps, over ROS 2, ZeroMQ or gRPC |
 
@@ -43,7 +42,29 @@ About 500 channels on six modules (five fingertips and the palm), 0.1 N resoluti
 | Weight | 320 g, including cables and straps |
 | Hand size fit | Optimized for 50th-percentile adult male hands, fits 40th to 70th, sliding joints adapt to finger length |
 | Time to put on | < 10 s, hook-and-loop straps |
-| Continuous capture | 8 h, with hot-swappable spare battery |
 | Operating environment | 0–45 °C, 10% to 90% RH, non-condensing |
 
-See [Tactile interface](tactile.md) for wiring and channel layout.
+## Optional modules
+
+### Aero Ego Headband
+
+See [Aero Ego Headband](head-module.md).
+
+### Wrist tracker
+
+| Specification | Value |
+|---|---|
+| Wrist pose | 6-DoF tracking with optical-inertial fusion |
+| Optical markers | At least 13 infrared LEDs (850 nm) |
+| Inertial measurement unit | 6-axis IMU sampled at 1,000 Hz |
+| Magnetometer | 3-axis |
+| External battery | 5,000 mAh, connected over USB-C |
+
+### Wrist camera
+
+| Specification | Value |
+|---|---|
+| Camera type | Monocular RGB camera with rolling shutter |
+| Resolution and frame rate | 1280 × 720 at 30 fps |
+| Field of view | 140° horizontal × 110° vertical |
+| Coverage | Wrist-mounted view of the palm-side workspace |
